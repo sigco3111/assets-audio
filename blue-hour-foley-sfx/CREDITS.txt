@@ -1,0 +1,8 @@
+The Blue Hour Footsteps & Lighter SFX (나무 바닥 구두 발소리 8 + 지포 라이터 1)
+편집(트림·페이드): Patch (blendi) - https://patch.gg/games/blendi/the-blue-hour
+라이선스: CC0 1.0
+표기: 선택 (optional)
+
+원본 (Freesound, CC0):
+- step-wood-1 ~ 8: "Footsteps Dress Shoes Wood Floor" by allrealsound - https://freesound.org/people/allrealsound/sounds/161756/
+- lighter-1: "FIREIgn_Zippo Strike Close_MC.wav" by magnuscarlssen - https://freesound.org/people/magnuscarlssen/sounds/700894/
