@@ -1,0 +1,11 @@
+Friendlies 음악 5곡
+제작자: Kevin MacLeod (incompetech.com)
+라이선스: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+변경: MP3→Ogg Vorbis 변환(Patch), 크레딧을 Ogg 주석에 추가
+표기 필수:
+- "Casa Bossa Nova" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600012)
+- "BossaBossa" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600055)
+- "Beachfront Celebration" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200022)
+- "Samba Isobel" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700071)
+- "Blobby Samba" by Kevin MacLeod (https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200058)
+파일 출처: github.com/sigco3111/friendlies-ko (한글화 포크, 원작 Patch blendi/friendlies; 배포 사이트에서 받은 실제 파일, 저장소 LFS 원본 누락)

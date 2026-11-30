@@ -1,0 +1,15 @@
+{
+ "name": "Friendlies 음악 5곡 (Kevin MacLeod)",
+ "slug": "friendlies-kevin-macleod-music",
+ "zip": "friendlies-kevin-macleod-music.zip",
+ "file": "friendlies-kevin-macleod-music/friendlies-kevin-macleod-music.zip",
+ "author": "Kevin MacLeod (incompetech.com)",
+ "url": "https://incompetech.com/music/royalty-free/",
+ "license": "CC-BY 4.0",
+ "attr": "필수: \"Casa Bossa Nova\", \"BossaBossa\", \"Beachfront Celebration\", \"Samba Isobel\", \"Blobby Samba\" by Kevin MacLeod (incompetech.com), CC BY 4.0; 변경: MP3→Ogg Vorbis 변환(Patch)",
+ "date": "2026-11-30",
+ "tags": "music,bgm,bossa-nova,samba,latin,loop,incompetech,kevin-macleod,ogg,patch",
+ "notes": "Kevin MacLeod CC-BY 4.0 곡 5개(Ogg Vorbis, 각 약 4MB); Patch 자산 라이브러리에서 받은 MP3를 Patch가 Ogg로 변환·크레딧 태그 추가한 파일(Friendlies 배포본); 곡별 출처 링크는 CREDITS.txt; Friendlies의 Sonniss 효과음 30개는 재배포 금지 약관이라 제외",
+ "preview": "",
+ "kind": "배경음악"
+}
