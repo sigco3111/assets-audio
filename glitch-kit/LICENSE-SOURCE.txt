@@ -1,0 +1,4 @@
+라이선스 근거 기록 (glitch-kit)
+- Godot Asset Store 페이지 라이선스 표기: CC0
+- 페이지: https://store.godotengine.org/asset/vitamirae/glitch-kit-v1-0/
+- 확인일: 2026-12-10
