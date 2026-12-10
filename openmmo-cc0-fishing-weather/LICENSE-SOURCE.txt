@@ -1,0 +1,2 @@
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+Source and changes per file: CREDITS.md
