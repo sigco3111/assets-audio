@@ -1942,3 +1942,15 @@ OpenGameArt 수집 ansimuz 배경음악(칩튠·배틀·테마). 전부 OGA 페�
 ### The World Fell Silent
 - [다운로드와 분할 압축 안내](https://github.com/sigco3111/assets-audio/releases/tag/the-world-fell-silent-godot-v1) · [출처](https://store.godotengine.org/asset/tsorthan-grove/the-world-fell-silent/) · CC0 1.0
 - [팩 상세와 해시](the-world-fell-silent/pack.md)
+
+### 물 위의 모든 색 배경음악 6곡 (AI 생성, CC BY 4.0)
+- 파일: `every-color-overboard-music/every-color-overboard-music.zip` (7.6MB, MP3 6곡: 시장·골목·석호·대공연장 85초 루프, 축제 61초, 피날레 120초)
+- 제작: nearbycoder / 라이선스: CC BY 4.0 (표기 필수) / 원본: https://github.com/nearbycoder/every-color-overboard
+- 듣기 샘플: [every-color-overboard-music_sample.ogg](previews/every-color-overboard-music_sample.ogg) (raw: https://raw.githubusercontent.com/sigco3111/assets-audio/main/previews/every-color-overboard-music_sample.ogg)
+- 비고: OpenAI Sound로 생성한 AI 음원. 마블링(에브루) 도시 경영 게임의 장소별 루프
+
+### 물 위의 모든 색 효과음 42종·환경음 3종 (AI 생성, CC BY 4.0)
+- 파일: `every-color-overboard-sfx/every-color-overboard-sfx.zip` (1.9MB, MP3 45개: 동전 4·천 5·종이·서랍·항아리·도장·종·비둘기·환호·박수 + 운하·시장·비 환경음)
+- 제작: nearbycoder / 라이선스: CC BY 4.0 (표기 필수) / 원본: https://github.com/nearbycoder/every-color-overboard
+- 듣기 샘플: [every-color-overboard-sfx_sample.ogg](previews/every-color-overboard-sfx_sample.ogg) (raw: https://raw.githubusercontent.com/sigco3111/assets-audio/main/previews/every-color-overboard-sfx_sample.ogg)
+- 비고: OpenAI Sound로 생성한 AI 음원. 대표 효과음 8종과 환경음 1종을 이어 붙인 샘플

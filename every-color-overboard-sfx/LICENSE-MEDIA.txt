@@ -1,0 +1,9 @@
+The original words, pictures, models, music, voices and video in this
+repository are by nearbycoder, made with the AI tools named in CREDITS.md, and
+are licensed under Creative Commons Attribution 4.0 International, where rights
+allow: https://creativecommons.org/licenses/by/4.0/
+
+Please credit "Every Color Overboard by nearbycoder" and link to
+https://github.com/nearbycoder/every-color-overboard
+
+Fonts and three.js keep their own licences. See CREDITS.md.

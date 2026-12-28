@@ -1,0 +1,16 @@
+{
+ "name": "물 위의 모든 색 배경음악 6곡 (AI 생성, CC BY 4.0)",
+ "slug": "every-color-overboard-music",
+ "zip": "every-color-overboard-music.zip",
+ "file": "every-color-overboard-music/every-color-overboard-music.zip",
+ "author": "nearbycoder",
+ "url": "https://github.com/nearbycoder/every-color-overboard",
+ "license": "CC-BY 4.0",
+ "attr": "required: \"Every Color Overboard by nearbycoder\" + https://github.com/nearbycoder/every-color-overboard (CC BY 4.0)",
+ "date": "2026-12-28",
+ "tags": "music,bgm,ai-generated,cc-by-4.0,mp3,marble,fantasy,market,lagoon,carnival,finale,loop",
+ "notes": "**라이선스: CC BY 4.0** (원작 LICENSE-MEDIA). 크레딧 \"Every Color Overboard by nearbycoder\"와 원본 저장소 링크를 표기하면 상업적 사용·수정·재배포가 가능합니다. 음원은 OpenAI Sound로 생성한 AI 음원이며 원작자가 그 도구로 만들었습니다.",
+ "preview": "preview.png",
+ "kind": "배경음악",
+ "sample": "sample.ogg"
+}
