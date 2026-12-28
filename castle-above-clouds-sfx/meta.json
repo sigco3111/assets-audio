@@ -1,0 +1,15 @@
+{
+ "name": "「구름 위의 성」 효과음 16종",
+ "slug": "castle-above-clouds-sfx",
+ "zip": "castle-above-clouds-sfx.zip",
+ "file": "castle-above-clouds-sfx/castle-above-clouds-sfx.zip",
+ "preview": "preview.png",
+ "url": "https://github.com/KiaraMarku/castle-above-the-clouds",
+ "license": "퍼블릭 도메인",
+ "author": "Kiara Marku",
+ "tags": "sfx,footstep,door,gate,chest,fire,wind,dragon,roar,loop,ogg,castle-above-clouds,효과음,발소리,문,불,바람,드래곤",
+ "attr": "표기 불필요 (퍼블릭 도메인, 원작 README 표기)",
+ "date": "2026-12-28",
+ "notes": "원작 게임에 내장된 MP3 16종을 OGG로 변환. 발소리 6, 문·빗장·성문 4, 상자 1, 모닥불·바람 루프 2, 드래곤 3. 개별 음원의 원본 출처는 원작 README에 없음.",
+ "kind": "효과음"
+}
