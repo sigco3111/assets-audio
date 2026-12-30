@@ -1,0 +1,16 @@
+{
+ "name": "주차 게임 도시 환경음·차량 소리 14종 (CC0)",
+ "slug": "parking-game-city-sounds",
+ "zip": "parking-game-city-sounds.zip",
+ "file": "parking-game-city-sounds/parking-game-city-sounds.zip",
+ "author": "Daniel Vasiliev (Parking game)",
+ "url": "https://github.com/DanielVasiliev/Parking-Game-v0",
+ "license": "CC0",
+ "attr": "optional: Daniel Vasiliev (github.com/DanielVasiliev/Parking-Game-v0); 원작 녹음 제작자는 CREDITS.txt",
+ "date": "2026-12-31",
+ "tags": "sfx,ambience,cc0,mp3,car,engine,horn,street,rain,market,city,loop,효과음,환경음,자동차",
+ "notes": "**라이선스: CC0 1.0** — 표기 없이 사용 가능. 원작 게임 `sounds/` 원본 그대로. 차량 엔진 루프 2종·경적 3종·교회 종·포트홀 충격음 + 도시 환경 루프 9종(분수·시장·비·술집·작업장·개·칼새·귀뚜라미·도심). MP3 14개, 일부는 구간 JSON 동봉. 루프로 잘라 쓰기 좋고 원본 CC0 녹음 목록은 팩 CREDITS.txt에 있음.",
+ "preview": "",
+ "kind": "효과음",
+ "sample": "sample.ogg"
+}

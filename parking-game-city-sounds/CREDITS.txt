@@ -1,0 +1,23 @@
+Parking game - https://github.com/DanielVasiliev/Parking-Game-v0 (sounds/)
+All files here are CC0 1.0 (public domain). Credit is optional; thanks to the original recorders.
+
+bumps.mp3 - a wheel dropping into a hole, mixed from:
+  "impactSoft_heavy" from Impact Sounds by Kenney - https://kenney.nl/assets/impact-sounds - CC0
+  "Big Thump" from Toolbox Rummaging by Ben Burnes - https://abstractionmusic.com - CC0
+engine-twin.mp3 - a Fiat 500 of 1971 pulling away, by martian - https://freesound.org/people/martian/sounds/648365/ - CC0
+engine-four.mp3 - a Peugeot 404 of 1964, by Sadiquecat - https://freesound.org/people/Sadiquecat/sounds/647562/ - CC0
+horns.mp3 - car horn by keweldog - https://freesound.org/people/keweldog/sounds/182474/ - CC0
+             Old Car Horns by craigsmith - https://freesound.org/people/craigsmith/sounds/479995 - CC0
+             Car Horn Beeps by craigsmith - https://freesound.org/people/craigsmith/sounds/438616/ - CC0
+bells.mp3 - a church clock striking twelve, by JarredGibb - https://freesound.org/people/JarredGibb/sounds/219044/ - CC0
+street-hum.mp3 - a distant highway, by monotraum - https://freesound.org/people/monotraum/sounds/208502/ - CC0
+street-rain.mp3 - light rain in a city street, by BonnyOrbit - https://freesound.org/people/BonnyOrbit/sounds/380651/ - CC0
+street-swifts.mp3 - a summer evening with swifts, by Kinoton - https://freesound.org/people/Kinoton/sounds/611708/ - CC0
+street-crickets.mp3 - crickets at night, by Defelozedd94 - https://freesound.org/people/Defelozedd94/sounds/522298/ - CC0
+street-dogs.mp3 - dogs barking far away in a village at night, by felix.blume - https://freesound.org/people/felix.blume/sounds/705299/ - CC0
+street-market.mp3 - the market on Campo de' Fiori in Rome, 1999, by lollosound - https://freesound.org/people/lollosound/sounds/159614/ - CC0
+street-tavern.mp3 - an old restaurant in Naples, by extrafonia - https://freesound.org/people/extrafonia/sounds/321626/ - CC0
+street-workshop.mp3 - a blacksmith, by Emmaproductions - https://freesound.org/people/Emmaproductions/sounds/254371/ - CC0
+street-fountain.mp3 - a small fountain, by martats - https://freesound.org/people/martats/sounds/156969/ - CC0
+
+Cut into loops, bass reduced and loudness matched by the game's own tools (tools/engines.py, horns.py, bumps.py, bells.py, ambience.py).

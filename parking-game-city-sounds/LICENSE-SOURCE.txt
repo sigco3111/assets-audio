@@ -1,0 +1,11 @@
+License: CC0 1.0 Universal (public domain dedication)
+Applies to: every file in this pack.
+
+The original repository states for these recordings "public domain (CC0), no credit needed"
+(sounds/SOURCES.md in https://github.com/DanielVasiliev/Parking-Game-v0).
+The recordings come from freesound.org, kenney.nl and abstractionmusic.com, all published CC0.
+
+CC0 1.0 full text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Summary: no copyright reserved; copy, modify, distribute and use commercially without asking or crediting.
+
+Collected 2026-12-31 by sigco3111 asset library. Files are unchanged copies of the repository's sounds/.
