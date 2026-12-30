@@ -1,0 +1,6 @@
+[
+ {"word": "hey", "mood": ["warn", "slow", "shock"], "sex": "m", "at": 0.1, "long": 0.859},
+ {"word": "breath", "mood": ["shock", "warn"], "sex": "f", "at": 1.159, "long": 0.55},
+ {"word": "whoo", "mood": ["warn", "slow"], "sex": "f", "at": 1.909, "long": 0.9},
+ {"word": "moan", "mood": ["shock", "slow"], "sex": "f", "at": 3.009, "long": 0.96}
+]

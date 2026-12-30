@@ -1,0 +1,9 @@
+License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) for the voice recordings from
+Emozionalmente (Fabio Catania), the Multilingual Spoken Words Corpus (MLCommons), klankbeeld and AderuMoro;
+Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0) for the non-word sounds from EmoGator (Fred Buhl);
+CC0 1.0 for the two Reitanna recordings inside cries.mp3.
+
+Basis: sounds/SOURCES.md in https://github.com/DanielVasiliev/Parking-Game-v0 lists each source and license.
+The pack as a whole is distributed under CC BY 4.0: keep the credits in CREDITS.txt with any reuse.
+
+Collected 2026-12-31 by sigco3111 asset library. Files are unchanged copies of the repository's sounds/.

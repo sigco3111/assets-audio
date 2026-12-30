@@ -1,0 +1,19 @@
+Parking game - https://github.com/DanielVasiliev/Parking-Game-v0 (sounds/)
+Attribution is REQUIRED for the files below (CC BY 4.0 / Apache 2.0).
+
+it-drivers.mp3, it-people.mp3 - short recordings of real people, cut to single phrases and words:
+  Emozionalmente by Fabio Catania - https://zenodo.org/records/12616095 - CC BY 4.0
+    (volunteers acting short sentences: "Presto!", street talk)
+  Multilingual Spoken Words Corpus by Mazumder et al., MLCommons (2021) - https://mlcommons.org/en/multilingual-spoken-words - CC BY 4.0
+    (from Mozilla Common Voice recordings by volunteers: "Attento!", "Ciao")
+  EmoGator by Fred Buhl - https://github.com/fredbuhl/emogator - Apache License 2.0
+    (sounds without words: a gasp, an "oh", a grumble, a laugh)
+
+cries.mp3 - what people on foot let out when the car frightens them, from freesound.org:
+  "Hey!" - man screaming HEY breaking voice by klankbeeld - https://freesound.org/people/klankbeeld/sounds/368824/ - CC BY 4.0
+  a gasp - Gasps by AderuMoro - https://freesound.org/people/AderuMoro/sounds/213292/ - CC BY 4.0
+  a surprised cry - WOOH by Reitanna - https://freesound.org/people/Reitanna/sounds/242656/ - CC0
+  a frightened moan - scared uuuh by Reitanna - https://freesound.org/people/Reitanna/sounds/242662/ - CC0
+
+Changes: cut to the phrase, word or sound, less bass, more edge, even loudness (the game's tools/voices.py, tools/cries.py).
+The speakers are anonymous volunteers; do not try to identify them.

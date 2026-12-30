@@ -1,0 +1,16 @@
+{
+ "name": "주차 게임 이탈리아어 인물 음성·비명 (CC BY 4.0)",
+ "slug": "parking-game-italian-voices",
+ "zip": "parking-game-italian-voices.zip",
+ "file": "parking-game-italian-voices/parking-game-italian-voices.zip",
+ "author": "Daniel Vasiliev (Parking game)",
+ "url": "https://github.com/DanielVasiliev/Parking-Game-v0",
+ "license": "CC-BY 4.0",
+ "attr": "필수: Emozionalmente by Fabio Catania (zenodo.org/records/12616095, CC BY 4.0), Multilingual Spoken Words Corpus (MLCommons 2021, CC BY 4.0), EmoGator by Fred Buhl (Apache 2.0), klankbeeld·AderuMoro (freesound, CC BY 4.0); 원본 저장소 github.com/DanielVasiliev/Parking-Game-v0",
+ "date": "2026-12-31",
+ "tags": "voice,sfx,cc-by-4.0,mp3,italian,people,driver,scream,ambient,음성,이탈리아어,비명",
+ "notes": "**라이선스: CC BY 4.0(+일부 Apache 2.0)** — CREDITS.txt의 제작자·원본 링크 표기 필수. 이탈리아어 도시 배경용 인물 음성 2종(운전자·지나가는 사람)과 차에 놀란 비명. MP3 3개 + 구간 JSON 3개. Emozionalmente·Multilingual Spoken Words Corpus·EmoGator·freesound CC BY 녹음을 원작자가 잘라 저역·음량만 다듬음.",
+ "preview": "",
+ "kind": "음성",
+ "sample": "sample.ogg"
+}
